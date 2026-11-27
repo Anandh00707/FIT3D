@@ -1,0 +1,14 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local dependencies and temporary files
+node_modules/
+.env
+.env.*
+!.env.example
+*.log

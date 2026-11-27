@@ -1,0 +1,9 @@
+# FITIN3D is a static HTML/CSS/JavaScript site. No build command required.
+[build]
+  publish = "."
+
+# Keep the main entry point fresh after each GitHub commit.
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
